@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Ride ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+.hero {
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.bike {
+    font-size: 4rem;
+    margin: 20px 0;
+}
+
+.section {
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.05);
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.section h2 {
+    color: #ffb6c1;
+}
+
+.memory {
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.road {
+    margin: 50px 0;
+    font-size: 1.2rem;
+}
+
+.footer {
+    padding: 30px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Our Ride ❤️</h1>
+    <p>A memory that turned into feelings</p>
+    <div class="bike">🏍️</div>
+</div>
+
+<div class="section">
+    <h2>1.5 Years of Friendship</h2>
+    <p>
+        From strangers to friends,  
+        from friends to something more beautiful.
+    </p>
+</div>
+
+<div class="section">
+    <h2>The Moment I’ll Never Forget</h2>
+    <p class="memory">
+        The day you rode my bike  
+        and I sat behind you.  
+        <br><br>
+        I trusted you with my balance,  
+        without realizing  
+        I was trusting you with my heart.
+    </p>
+</div>
+
+<div class="section">
+    <h2>What You Mean To Me</h2>
+    <p>
+        You make ordinary moments special.  
+        You make silence comfortable.  
+        You make the road feel safer.
+    </p>
+</div>
+
+<div class="road">
+    🛣️ Wherever this road goes…  
+    <br>
+    I want to ride it with you.
+</div>
+
+<div class="section">
+    <h2>My Confession</h2>
+    <p class="memory">
+        I like you.  
+        Not as just a friend.  
+        Not temporarily.  
+        <br><br>
+        I like you in a way  
+        that makes the future feel exciting.
+    </p>
+</div>
+
+<div class="footer">
+    Always your pillion ❤️
+</div>
+
+</body>
+</html>
